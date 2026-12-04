@@ -1,0 +1,4 @@
+{
+  "kind": "noul",
+  "question": "Does a reader need an API key, access token, or a paid/registered account with some service to follow this page's main example? Ignore optional LangSmith tracing keys. Answer no if it runs locally or free without credentials."
+}
